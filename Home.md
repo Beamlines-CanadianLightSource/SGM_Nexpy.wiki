@@ -13,4 +13,4 @@ Please follow the [Installation and Getting Start](https://github.com/Beamlines-
 
 ### Facing issues and problems?
 
-Please keep in mind that **Google** is often fastest way to finding a solution. However, there is thorough documentation of SGM_Nexpy tools available online.
+Please keep in mind that **Google** is often fastest way to finding a solution.  However, thorough documentation of SGM_Nexpy tools is available in this wiki.
