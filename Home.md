@@ -8,7 +8,7 @@ The SGM beamline at the Canadian Light Source is now writing experimental data u
 
 ### Getting start?
 
-Please follow the [Installation and Getting Start](https://github.com/Beamlines-CanadianLightSource/SGM-Beamline/wiki/1.-Installation-and-Getting-Start) instruction
+Please follow the [Installation and Getting Start](https://github.com/Beamlines-CanadianLightSource/SGM_Nexpy/wiki/1.-Installation-and-Getting-Started) instruction
 
 
 ### Facing issues and problems?
